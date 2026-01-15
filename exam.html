@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Exam</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="examHeader">
+  <div>
+    <b id="user"></b><br>
+    <span id="section"></span>
+  </div>
+  <div>
+    ⏳ <span id="timer"></span><br>
+    🕒 <span id="clock"></span>
+  </div>
+</header>
+
+<div class="examBody">
+  <div id="questionBox"></div>
+  <div id="palette"></div>
+</div>
+
+<div class="nav">
+  <button onclick="prevQ()">⬅ Back</button>
+  <button onclick="nextQ()">Next ➡</button>
+</div>
+
+<script src="questions.js"></script>
+<script src="exam.js"></script>
+</body>
+</html>

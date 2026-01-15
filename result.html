@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Result</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="resultPage">
+  <h1>Result Dashboard</h1>
+
+  <div class="card">
+    <p><b>Name:</b> <span id="rName"></span></p>
+    <p><b>Test:</b> <span id="rTest"></span></p>
+    <p><b>Score:</b> <span id="rScore"></span></p>
+    <p><b>Percentage:</b> <span id="rPercent"></span></p>
+  </div>
+
+  <div class="card grid">
+    <div>✅ Right<br><b id="rRight"></b></div>
+    <div>❌ Wrong<br><b id="rWrong"></b></div>
+    <div>⬜ Not Attempted<br><b id="rNA"></b></div>
+  </div>
+
+  <div class="card">
+    <h3>Section Wise</h3>
+    <p>English: <span id="sEng"></span></p>
+    <p>Reasoning: <span id="sRes"></span></p>
+    <p>Maths: <span id="sMath"></span></p>
+    <p>GK: <span id="sGK"></span></p>
+  </div>
+
+  <button onclick="goHome()">🏠 Home</button>
+
+  <h2>Previous Attempts</h2>
+  <div id="history"></div>
+</div>
+
+<script src="result.js"></script>
+</body>
+</html>

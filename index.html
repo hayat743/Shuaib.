@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mock Test Portal</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<header>
+  <h1>Mock Test Portal</h1>
+  <p>Practice 5 Sample Tests for Free!</p>
+</header>
+
+<main>
+
+  <!-- 🔹 USER NAME SECTION (Phase 4-B) -->
+  <section id="user-section">
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="saveUser()">Start</button>
+  </section>
+
+  <!-- 🔹 TEST SELECTION -->
+  <section id="test-selection" class="hidden">
+    <h2>Select a Test</h2>
+    <div class="tests">
+      <button onclick="startTest(0)">Test 1</button>
+      <button onclick="startTest(1)">Test 2</button>
+      <button onclick="startTest(2)">Test 3</button>
+      <button onclick="startTest(3)">Test 4</button>
+      <button onclick="startTest(4)">Test 5</button>
+    </div>
+  </section>
+
+  <!-- 🔹 QUIZ SECTION -->
+  <section id="quiz-section" class="hidden">
+
+    <div class="top-bar">
+      <h2 id="quiz-title">Mock Test</h2>
+      <div id="timer">⏱ 45:00</div>
+    </div>
+
+    <div id="question-container"></div>
+
+    <div id="palette"></div>
+
+    <div class="nav-buttons">
+      <button onclick="prevQuestion()">Back</button>
+      <button onclick="nextQuestion()">Next</button>
+    </div>
+
+  </section>
+
+  <!-- 🔹 RESULT SECTION -->
+  <section id="result-section" class="hidden">
+    <h2>Result Card</h2>
+
+    <div class="result-box">
+      <p id="final-name"></p>
+      <p id="score"></p>
+      <p id="right"></p>
+      <p id="wrong"></p>
+      <p id="not-attempted"></p>
+    </div>
+
+    <button onclick="restart()">Home</button>
+  </section>
+
+</main>
+
+<footer>
+  <p>Created by Shuaib | Free Mock Test Portal</p>
+</footer>
+
+<!-- 🔹 MAIN SCRIPT -->
+<script src="script.js"></script>
+
+<!-- 🔹 SERVICE WORKER -->
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
+</script>
+
+</body>
+</html>
